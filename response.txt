@@ -1,0 +1,9 @@
+So you want to know how to remove an image from your website. That's a great question!
+
+In our Sigma web development course, we cover various aspects of web development, including HTML, CSS, JavaScript, and more.
+
+To remove an image from your website, you can simply delete the img tag that contains the image file in your HTML code. If you're using an HTML editor or a content management system like WordPress, you might also need to update any links or references to the image elsewhere on your site.
+
+We cover this topic in our video on "Images and Media" (Video 3). Specifically, we discuss how to add, remove, and manipulate images in your website's code. If you want to learn more about removing an image from your website, I recommend watching Video 3 at timestamp 4:40 onwards, where we dive into the details of deleting an image from your HTML code.
+
+If you have any further questions or need more guidance, feel free to ask!
